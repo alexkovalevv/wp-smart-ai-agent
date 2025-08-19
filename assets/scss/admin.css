@@ -1,0 +1,81 @@
+.wcsaa-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+  margin-bottom: 20px;
+}
+@media (max-width: 1024px) {
+  .wcsaa-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.wcsaa-card {
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+  padding: 16px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+.wcsaa-card h2 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.wcsaa-stats {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.wcsaa-stat {
+  background: #f6f7f7;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+  padding: 10px 12px;
+  min-width: 120px;
+  text-align: center;
+}
+
+.wcsaa-actions .button {
+  margin-right: 8px;
+}
+
+.wcsaa-review-text {
+  max-width: 600px;
+}
+
+.wcsaa-badge-error {
+  display: inline-block;
+  background: #d63638;
+  color: #fff;
+  border-radius: 2px;
+  padding: 0 6px;
+  font-size: 11px;
+  line-height: 18px;
+  margin-right: 6px;
+}
+
+.wcsaa-error-reason {
+  margin-top: 6px;
+  color: #d63638;
+}
+
+.wp-list-table .column-rating {
+  width: 90px;
+}
+.wp-list-table .column-product_id {
+  width: 110px;
+}
+.wp-list-table .column-provider_model {
+  width: 200px;
+}
+.wp-list-table .column-author {
+  width: 160px;
+}
+.wp-list-table .column-actions {
+  width: 120px;
+}
+
+/*# sourceMappingURL=admin.css.map */
